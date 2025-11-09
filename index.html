@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>byjayleemay — Emotion first. Always.</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/style.css" />
+  <meta name="description" content="Modern Nostalgia: a cinematic, emotion-first portfolio by Jaylee May." />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <div class="logo">
+        <span class="logo-script">by</span>
+        <span class="logo-word">jayleemay</span>
+      </div>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#presets">Presets</a>
+        <a href="#contact" class="btn btn-outline">Contact</a>
+      </nav>
+    </div>
+
+    <section class="hero container" id="home" role="region" aria-label="Hero">
+      <div class="hero-copy">
+        <h1>Emotion first. Always.</h1>
+        <p class="lead">Modern Nostalgia — photography and design that feels cinematic, gentle, and human.</p>
+        <div class="cta-row">
+          <a href="#gallery" class="btn">View Work</a>
+          <a href="#about" class="link">Learn the story</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <!-- Replace this with your own image in /images/hero.jpg -->
+        <div class="hero-frame" aria-hidden="true"></div>
+      </div>
+    </section>
+  </header>
+
+  <main id="main">
+    <section id="about" class="section container">
+      <div class="split">
+        <div>
+          <h2 class="eyebrow">About</h2>
+          <h3>Modern Nostalgia</h3>
+          <p>
+            I’m Jaylee — I make images and experiences that carry memory and feeling.
+            My work blends vintage tones, soft light, and editorial minimalism.
+          </p>
+          <p>
+            This space is a living archive of reinvention, craft, and honest emotion.
+          </p>
+        </div>
+        <figure class="polaroid">
+          <!-- Replace with /images/portrait.jpg -->
+          <div class="polaroid-photo"></div>
+          <figcaption>Jaylee, somewhere between then & now.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <h2 class="eyebrow">Portfolio</h2>
+        <h3>Selected Works</h3>
+        <p class="section-intro">A small look at what “Modern Nostalgia” feels like.</p>
+        <div class="grid gallery-grid">
+          <!-- Replace placeholders with your images in /images -->
+          <div class="card reveal"><div class="ph"></div></div>
+          <div class="card reveal"><div class="ph"></div></div>
+          <div class="card reveal"><div class="ph"></div></div>
+          <div class="card reveal"><div class="ph"></div></div>
+          <div class="card reveal"><div class="ph"></div></div>
+          <div class="card reveal"><div class="ph"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="presets" class="section container">
+      <h2 class="eyebrow">Shop</h2>
+      <h3>Modern Nostalgia Presets</h3>
+      <p class="section-intro">
+        Subtle color palettes and soft portrait tones that echo memory.
+      </p>
+      <div class="grid cards-3">
+        <article class="product card reveal">
+          <h4>Modern Nostalgia — Classic</h4>
+          <p>Rich reds, teal greens, and warm creams for cinematic everyday edits.</p>
+          <a class="btn btn-sm" href="#">Learn more</a>
+        </article>
+        <article class="product card reveal">
+          <h4>Modern Nostalgia — Soft Portrait</h4>
+          <p>Delicate skin tones and gentle contrast for intimate portraits.</p>
+          <a class="btn btn-sm" href="#">Learn more</a>
+        </article>
+        <article class="product card reveal">
+          <h4>Modern Nostalgia — Grain</h4>
+          <p>Film-inspired grain and texture options for tactile, lived-in mood.</p>
+          <a class="btn btn-sm" href="#">Learn more</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="eyebrow">Contact</h2>
+        <h3>Say hello</h3>
+        <p class="section-intro">For projects, prints, or collaborations.</p>
+        <form name="contact" class="contact" data-netlify="true">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required>
+          </label>
+          <label class="full">
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn">Send</button>
+        </form>
+        <p class="contact-alt">
+          Or email <a href="mailto:hello@byjayleemay.com">hello@byjayleemay.com</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> byjayleemay — Emotion first. Always.</p>
+      <div class="social">
+        <a href="https://instagram.com/byjayleemay" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://beacons.ai/byjayleemay" target="_blank" rel="noopener">Beacons</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
